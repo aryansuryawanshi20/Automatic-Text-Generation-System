@@ -1,0 +1,66 @@
+body {
+    background: linear-gradient(135deg, #0a0a23, #0d0d2b);
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-text {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    color: #ffffff;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    color: #9fa8da;
+}
+
+.home-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-input input {
+    padding: 0.8rem;
+    width: 300px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1c1c3c;
+    color: #ffffff;
+    margin-right: 10px;
+}
+
+.home-input button {
+    background-color: #2979ff;
+    color: white;
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.testimonial {
+    text-align: center;
+    padding: 30px;
+    font-size: 1.2rem;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #ffffff;
+}
+
+.result-box {
+    background-color: #1c1c3c;
+    padding: 1rem;
+    border-radius: 10px;
+    color: #ffffff;
+    margin-top: 1rem;
+}

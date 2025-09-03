@@ -1,0 +1,7 @@
+streamlit
+transformers
+torch
+python-dotenv
+textblob
+duckduckgo-search
+cohere
